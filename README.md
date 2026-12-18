@@ -1,15 +1,40 @@
 # Bhuwan Panta
 
-**Backend engineer · Go & Python · Lalitpur, Nepal**
+**Backend & Systems Engineer | Go · Python · Agent Engineering**
 
-I’ve spent six years building software, from automating logistics workflows to developing security tools for CI/CD pipelines. I also build MCP servers and prototype AI agent workflows.
+I'm a software engineer with 6 years of experience building backend
+systems, workflow automation, and security infrastructure.
 
-I like tracing a design decision down to what happens at runtime. On a CI runner, for example, moving a buffer to a temporary file may still count against the same memory limit if the filesystem is backed by RAM.
+My work spans logistics automation, distributed backend services,
+network proxies, CI/CD security, and AI agent systems.
 
-### Design questions I work on
+I care about how systems behave beyond their happy paths:
+under resource constraints, partial failures, concurrent workloads,
+and changing business requirements.
 
-- **Go & networking** — If an upstream connection drops halfway through a streamed request, can the proxy replay the body? Is it safe to retry?
-- **Storage** — For a read-heavy workload, when is the memory saved by an embedded database worth the extra lookup latency?
-- **AI agents** — What can an MCP server compute locally, and what context does the model need to answer follow-up questions?
+### Engineering Focus
 
-[LinkedIn](https://www.linkedin.com/in/bhuwan-panta/) · [Email](mailto:ricky.pantha@gmail.com)
+- **Backend & Systems:** Service architecture, concurrency,
+  networking, API design, and performance optimization.
+- **Data & Storage:** Database internals, storage trade-offs,
+  consistency models, and memory-efficient processing.
+- **Security & Infrastructure:** CI/CD security, HTTP proxies,
+  policy enforcement, and authentication.
+- **Agent Engineering:** MCP, agent orchestration, structured
+  outputs, context management, and secure tool execution.
+
+### Beyond the Application Layer
+
+I enjoy exploring the internals of the technologies I work with,
+from Go's runtime and database storage engines to network protocols
+and agent execution architectures.
+
+I value simplicity, explicit trade-offs, and architectural
+decisions grounded in actual system behavior rather than trends.
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bhuwan-panta/)
+[![Email](https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail)](mailto:ricky.pantha@gmail.com)
+
+Based in Nepal 🇳🇵
